@@ -1,0 +1,1 @@
+Scenario: User opens app for the first time
